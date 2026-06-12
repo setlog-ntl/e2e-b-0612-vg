@@ -16,7 +16,7 @@ function parsePreset(raw: string | undefined): DesignPreset {
 }
 
 export const siteConfig = {
-  name: process.env.NEXT_PUBLIC_SITE_NAME || '홍길동',
+  name: process.env.NEXT_PUBLIC_SITE_NAME || 'E2E-B-1781232050',
   nameEn: process.env.NEXT_PUBLIC_SITE_NAME_EN || 'Gildong Hong',
   title: process.env.NEXT_PUBLIC_TITLE || '프리랜서 개발자',
   titleEn: process.env.NEXT_PUBLIC_TITLE_EN || 'Freelance Developer',
@@ -30,7 +30,7 @@ export const siteConfig = {
   socials: parseJSON<SocialItem[]>(process.env.NEXT_PUBLIC_SOCIALS, []),
   extraContacts: parseJSON<ExtraContactItem[]>(process.env.NEXT_PUBLIC_EXTRA_CONTACTS, []),
   avatarUrl: process.env.NEXT_PUBLIC_AVATAR_URL || null,
-  accentColor: process.env.NEXT_PUBLIC_ACCENT_COLOR || '#3b82f6',
+  accentColor: process.env.NEXT_PUBLIC_ACCENT_COLOR || '#1e1b4b',
   designPreset: parsePreset(process.env.NEXT_PUBLIC_DESIGN_PRESET || 'pro'),
   fontFamily: process.env.NEXT_PUBLIC_FONT_FAMILY || 'Pretendard Variable',
   gaId: process.env.NEXT_PUBLIC_GA_ID || null,
